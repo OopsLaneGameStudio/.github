@@ -1,0 +1,14 @@
+profile/README.md
+  h_93cf275226e68b 1,3,5,7-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "38f260f59e48d0cf349218f08debc0decc659751",
+  "prompts": {},
+  "humans": {
+    "h_93cf275226e68b": {
+      "author": "kaining.lkn <kaining.lkn@antgroup.com>"
+    }
+  }
+}
